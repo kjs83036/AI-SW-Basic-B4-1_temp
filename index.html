@@ -1,304 +1,165 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>김지수 | 풀스택 개발자 포트폴리오</title>
-  <meta name="description" content="김지수의 풀스택 개발자 포트폴리오 - 웹 개발 프로젝트와 기술 스택을 소개합니다." />
-  <link rel="stylesheet" href="css/style.css" />
-  <!-- Font Awesome 아이콘 (허용 라이브러리) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <!-- Google Fonts (허용 라이브러리) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>My SPA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
+    <header class="header">
+        <nav class="nav">
+            <div id="logo" ><a href="#">logo</a></div>
+            
+            <ul class="nav-menu">
 
-  <!-- ===== HEADER / NAV ===== -->
-  <header class="header" id="header">
-    <nav class="nav" aria-label="주 내비게이션">
-      <a href="#hero" class="nav__logo">KJS<span class="nav__logo-dot">.</span></a>
-
-      <!-- 모바일 햄버거 버튼 -->
-      <button class="nav__hamburger" id="hamburgerBtn" aria-label="메뉴 열기/닫기" aria-expanded="false">
-        <span class="nav__hamburger-bar"></span>
-        <span class="nav__hamburger-bar"></span>
-        <span class="nav__hamburger-bar"></span>
-      </button>
-
-      <ul class="nav__menu" id="navMenu" role="list">
-        <li><a href="#about" class="nav__link">소개</a></li>
-        <li><a href="#skills" class="nav__link">기술</a></li>
-        <li><a href="#projects" class="nav__link">프로젝트</a></li>
-        <li><a href="#contact" class="nav__link">연락</a></li>
-        <!-- 다크모드 토글 -->
-        <li>
-          <button class="nav__theme-toggle" id="themeToggleBtn" aria-label="다크/라이트 모드 전환">
-            <i class="fa-solid fa-moon" id="themeIcon"></i>
-          </button>
-        </li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="hero" aria-labelledby="heroHeading">
-      <div class="hero__content">
-        <p class="hero__greeting">안녕하세요 👋</p>
-        <h1 class="hero__heading" id="heroHeading">
-          저는 <span class="hero__name">김지수</span>입니다.
-        </h1>
-        <p class="hero__sub">풀스택 개발자 | 배움을 즐기는 사람</p>
-        <div class="hero__cta">
-          <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
-          <a href="#contact" class="btn btn--outline">연락하기</a>
-        </div>
-      </div>
-      <div class="hero__scroll-indicator" aria-hidden="true">
-        <span></span>
-      </div>
-    </section>
-
-    <!-- ===== ABOUT ===== -->
-    <section class="about section" id="about" aria-labelledby="aboutHeading">
-      <div class="container">
-        <h2 class="section__title" id="aboutHeading">소개</h2>
-        <div class="about__inner">
-          <div class="about__image-wrap">
-            <img
-              src="images/placeholder.svg"
-              alt="김지수 프로필 사진"
-              class="about__img"
-              width="200"
-              height="200"
-            />
-          </div>
-          <article class="about__text">
-            <h3 class="about__name">김지수</h3>
-            <p class="about__bio">
-              웹의 모든 계층을 이해하는 풀스택 개발자를 목표로 공부하고 있습니다.
-              HTML/CSS/JavaScript의 기본 원리를 탄탄히 익히고,
-              사용자 경험을 중심으로 생각하는 개발자가 되고 싶습니다.
-            </p>
-            <p class="about__bio">
-              현재는 React와 Node.js를 학습 중이며, 오픈소스 기여와 사이드 프로젝트를 통해
-              실력을 키우고 있습니다.
-            </p>
-            <ul class="about__info" role="list">
-              <li>
-                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-                <span>서울, 대한민국</span>
-              </li>
-              <li>
-                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
-                <span>컴퓨터공학 전공</span>
-              </li>
-              <li>
-                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                <a href="mailto:kjs83036@example.com">kjs83036@example.com</a>
-              </li>
+                <li>
+                    <a href="#about">about</a>
+                </li>
+                <li>
+                    <a href="#skills">skills</a>
+                </li>
+                <li>
+                    <a href="#projects">projects</a>
+                </li>
+                <li>
+                    <a href="#contact">contact</a>
+                </li>
             </ul>
-          </article>
+            <button type="button" class="dark" id="theme-toggle">dark</button>
+            <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
+    </header>
+    <main class = "main">
+        <section id="hero" class="reveal">
+            <div class="typing-container">
+                <h1 class="typing-text">Welcome to My SPA</h1>
+            </div>
+            <a href="#projects" class="cta-button">프로젝트 보기</a>
+            <p>아래로 스크롤하여 더 많은 정보를 확인하세요.</p>
+            <div class="scroll-indicator">↓</div>
+        </section>
+        <section id="about" class="reveal">
+            <div class="about-wrapper">
+                <div class="img-container">
+                    <img src="images/4DU1dJbNUptdJFGs6l_enP8eNEi2vT_iARjucx4w6QLKQHQ_kQrov3dyfN7Y4sld_3ilQ76pOUim7sr7WBbVkQ.webp" alt="대체 이미지" class="responsive-image">
+                    <div class="about-content">
+                        <h2>자기소개</h2>
+                        <h1>고준석</h1>
+                        <p>웹의 모든 계층을 이해하는 풀스택 개발자를 목표로 공부하고 있습니다. </p>
+                        <p>HTML/CSS/JavaScript의 기본 원리를 탄탄히 익히고, 사용자 경험을 중심으로 생각하는 개발자가 되고 싶습니다.</p>
+                        <ul class="about__info" role="list">
+                            <li>
+                                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                <span>서울, 대한민국</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                                <span>컴퓨터 전공예정</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <a href="mailto:kjs83036@example.com">kjs83036@example.com</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>    
+            </div>    
+        </section>
+        <section id="skills" class="reveal">
+            <h2>기술 스택</h2>
+            <div class="skills-grid">
+                <div class="skills-card">
+                    <img src="images/Python-logo-notext.svg.webp" alt="파이썬 로고">
+                    <h3>Python</h3>
+                </div>
+                <div class="skills-card">
+                    <img src="images/HTML5_logo_and_wordmark.svg.webp" alt="HTML 로고">
+                    <h3>HTML</h3>
+                </div>
+                <div class="skills-card">
+                    <img src="images/CSS3_logo_and_wordmark.svg.webp" alt="CSS 로고">
+                    <h3>CSS</h3>
+                </div>
+                <div class="skills-card">
+                    <img src="images/JavaScript-logo.png" alt="JS 로고">
+                    <h3>JavaScript</h3>
+                </div>
+             </div>
+        </section>
+        <section id="projects" class="reveal" aria-labelledby="project-title-1">
+            <div id="filter-buttons" class="filter-container">
+                <button type="button" class="btn-filter active" data-language="all">전체</button>
+                <button type="button" class="btn-filter" data-language="JavaScript">JavaScript</button>
+                <button type="button" class="btn-filter" data-language="HTML">HTML</button>
+                <button type="button" class="btn-filter" data-language="CSS">CSS</button>
+                <button type="button" class="btn-filter" data-language="Python">Python</button>
+            </div>
+            <div class="projects-grid">
+                <div class="init-load-container">
+                    <p>GitHub에서 최신 프로젝트 목록을 가져옵니다.</p>
+                    <button type="button" id="init-load-btn" class="btn-more">프로젝트 로드하기</button>
+                </div>
+                <article class="project-card" aria-labelledby="project-title-1">
+                    <h3 id="project-title-1">Project A</h3>
+                    <p>API에서 불러온 첫 번째 프로젝트 설명입니다.</p>
+                    <a href="#" class="btn-more">자세히 보기</a>
+                </article>
+                <article class="project-card" aria-labelledby="project-title-2">
+                    <h3 id="project-title-2">Project B</h3>
+                    <p>API에서 불러온 두 번째 프로젝트 설명입니다.</p>
+                    <a href="#" class="btn-more">자세히 보기</a>
+                </article>
+            </div>
+        </section>
+        <section id="contact" class="reveal">
+            
+            <div class="contact-container">
+                <h2>Contact Us</h2>
+                
+                <div id="successMessage" class="success-message">
+                    문의가 성공적으로 접수되었습니다!
+                </div>
+
+                <form id="contactForm" novalidate action="https://formspree.io/f/mbdndpee" method="POST" >
+                    <div class="form-group">
+                    <label for="name">이름</label>
+                    <input type="text" id="name" name="name">
+                    <span id="nameError" class="error-message"></span>
+                    </div>
+
+                    <div class="form-group">
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" name="email">
+                    <span id="emailError" class="error-message"></span>
+                    </div>
+
+                    <div class="form-group">
+                    <label for="message">메시지</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                    <span id="messageError" class="error-message"></span>
+                    </div>
+
+                    <button type="submit">보내기</button>
+                </form>
+            </div>
+        </section>
+        <button id="scrollTopBtn" class="scroll-top-btn" aria-label="맨 위로 이동">▲</button>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <p>© 2026 Developer. All rights reserved.</p>
+            <a href="http://github.com/kjs83036">깃허브</a>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== SKILLS ===== -->
-    <section class="skills section" id="skills" aria-labelledby="skillsHeading">
-      <div class="container">
-        <h2 class="section__title" id="skillsHeading">기술 스택</h2>
-        <div class="skills__grid">
-
-          <article class="skills__category">
-            <h3 class="skills__category-title">
-              <i class="fa-solid fa-code" aria-hidden="true"></i> 프론트엔드
-            </h3>
-            <ul class="skills__list" role="list">
-              <li class="skills__item">
-                <i class="fa-brands fa-html5" aria-hidden="true"></i>
-                <span>HTML5</span>
-              </li>
-              <li class="skills__item">
-                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
-                <span>CSS3</span>
-              </li>
-              <li class="skills__item">
-                <i class="fa-brands fa-js" aria-hidden="true"></i>
-                <span>JavaScript (ES6+)</span>
-              </li>
-              <li class="skills__item">
-                <i class="fa-brands fa-react" aria-hidden="true"></i>
-                <span>React (학습 중)</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="skills__category">
-            <h3 class="skills__category-title">
-              <i class="fa-solid fa-server" aria-hidden="true"></i> 백엔드
-            </h3>
-            <ul class="skills__list" role="list">
-              <li class="skills__item">
-                <i class="fa-brands fa-node-js" aria-hidden="true"></i>
-                <span>Node.js</span>
-              </li>
-              <li class="skills__item">
-                <i class="fa-solid fa-database" aria-hidden="true"></i>
-                <span>SQL / NoSQL</span>
-              </li>
-              <li class="skills__item">
-                <i class="fa-brands fa-python" aria-hidden="true"></i>
-                <span>Python</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="skills__category">
-            <h3 class="skills__category-title">
-              <i class="fa-solid fa-wrench" aria-hidden="true"></i> 도구
-            </h3>
-            <ul class="skills__list" role="list">
-              <li class="skills__item">
-                <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
-                <span>Git / GitHub</span>
-              </li>
-              <li class="skills__item">
-                <i class="fa-brands fa-docker" aria-hidden="true"></i>
-                <span>Docker (기초)</span>
-              </li>
-              <li class="skills__item">
-                <i class="fa-solid fa-terminal" aria-hidden="true"></i>
-                <span>Linux CLI</span>
-              </li>
-            </ul>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== PROJECTS (GitHub API) ===== -->
-    <section class="projects section" id="projects" aria-labelledby="projectsHeading">
-      <div class="container">
-        <h2 class="section__title" id="projectsHeading">프로젝트</h2>
-        <p class="projects__subtitle">GitHub에서 가져온 저장소 목록입니다.</p>
-
-        <!-- API 상태별 UI 컨테이너 -->
-        <div class="projects__status" id="projectsLoading" aria-live="polite" aria-label="프로젝트 로딩 중" hidden>
-          <div class="spinner" aria-hidden="true"></div>
-          <p>프로젝트를 불러오는 중...</p>
-        </div>
-
-        <div class="projects__status projects__status--error" id="projectsError" aria-live="assertive" hidden>
-          <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
-          <p id="projectsErrorMsg">프로젝트를 불러올 수 없습니다.</p>
-          <button class="btn btn--primary" id="retryBtn">다시 시도</button>
-        </div>
-
-        <div class="projects__status" id="projectsEmpty" hidden>
-          <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
-          <p>표시할 프로젝트가 없습니다.</p>
-        </div>
-
-        <!-- 카드 그리드 -->
-        <div class="projects__grid" id="projectsGrid" role="list" aria-label="프로젝트 카드 목록"></div>
-      </div>
-    </section>
-
-    <!-- ===== CONTACT ===== -->
-    <section class="contact section" id="contact" aria-labelledby="contactHeading">
-      <div class="container">
-        <h2 class="section__title" id="contactHeading">연락하기</h2>
-        <p class="contact__subtitle">궁금한 점이 있으시면 언제든지 연락해 주세요.</p>
-
-        <form class="contact__form" id="contactForm" novalidate>
-
-          <div class="form__group">
-            <label for="inputName" class="form__label">이름 <span aria-hidden="true">*</span></label>
-            <input
-              type="text"
-              id="inputName"
-              name="name"
-              class="form__input"
-              placeholder="홍길동"
-              autocomplete="name"
-            />
-            <span class="form__error" id="errorName" role="alert" aria-live="polite"></span>
-          </div>
-
-          <div class="form__group">
-            <label for="inputEmail" class="form__label">이메일 <span aria-hidden="true">*</span></label>
-            <input
-              type="email"
-              id="inputEmail"
-              name="email"
-              class="form__input"
-              placeholder="example@email.com"
-              autocomplete="email"
-            />
-            <span class="form__error" id="errorEmail" role="alert" aria-live="polite"></span>
-          </div>
-
-          <div class="form__group">
-            <label for="inputMessage" class="form__label">메시지 <span aria-hidden="true">*</span></label>
-            <textarea
-              id="inputMessage"
-              name="message"
-              class="form__input form__textarea"
-              placeholder="메시지를 입력해 주세요..."
-              rows="5"
-            ></textarea>
-            <span class="form__error" id="errorMessage" role="alert" aria-live="polite"></span>
-          </div>
-
-          <button type="submit" class="btn btn--primary form__submit">
-            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> 보내기
-          </button>
-
-          <div class="form__success" id="formSuccess" hidden>
-            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-            메시지가 성공적으로 전송되었습니다! 빠른 시일 내에 답변 드리겠습니다.
-          </div>
-        </form>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer" id="footer">
-    <div class="container">
-      <p class="footer__copy">&copy; 2026 김지수. All rights reserved.</p>
-      <ul class="footer__social" role="list">
-        <li>
-          <a href="https://github.com/kjs83036" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub 프로필">
-            <i class="fa-brands fa-github" aria-hidden="true"></i>
-          </a>
-        </li>
-        <li>
-          <a href="https://linkedin.com/in/kjs83036" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn 프로필">
-            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-          </a>
-        </li>
-        <li>
-          <a href="mailto:kjs83036@example.com" class="footer__social-link" aria-label="이메일 보내기">
-            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-          </a>
-        </li>
-      </ul>
-    </div>
-  </footer>
-
-  <!-- 스크롤 탑 버튼 (기준: 300px) -->
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" hidden>
-    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
-  </button>
-
-  <!-- JavaScript defer 연결 (PDF §4.4) -->
-  <script src="js/main.js" defer></script>
-
+        
+    </footer>
 </body>
 </html>
