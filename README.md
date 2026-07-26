@@ -221,5 +221,3 @@ pytest tests/test_srs_requirements.py -v
 ```
 
 ---
-
-© 2026 고준석 (kjs83036). All rights reserved.
