@@ -221,3 +221,6 @@ pytest tests/test_srs_requirements.py -v
 ```
 
 ---
+## 11 스크린 샷
+
+[mobile](.images/mobile)
