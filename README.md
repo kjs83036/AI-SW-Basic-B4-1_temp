@@ -224,5 +224,5 @@ pytest tests/test_srs_requirements.py -v
 ## 11 스크린 샷
 
 [mobile](images/mobile.png)
-[mobile](images/desktop.png)
-[mobile](images/white.png)
+[desktop](images/desktop.png)
+[white](images/white.png)
