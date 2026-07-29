@@ -1,0 +1,118 @@
+/* ==========================================
+   Contact 컴포넌트 (Contact Form)
+   ========================================== */
+
+#contact {
+  background: var(--contact-bg);
+  color: var(--text-color);
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 600px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  padding: 36px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px var(--shadow-color);
+}
+
+.contact-container h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+label {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.char-counter {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.char-counter.limit {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+input, textarea {
+  padding: 12px 14px;
+  font-size: 15px;
+  font-family: inherit;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+textarea {
+  resize: vertical;
+}
+
+input.invalid, textarea.invalid {
+  border-color: #ef4444;
+}
+
+.error-message {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 2px;
+  display: none;
+}
+
+.error-message.show,
+.success-message.show {
+  display: block;
+}
+
+.success-message {
+  display: none;
+  padding: 12px;
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid #10b981;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+#contactForm button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#contactForm button[type="submit"]:hover {
+  background-color: #1d4ed8;
+}

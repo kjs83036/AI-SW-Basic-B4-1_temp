@@ -3,17 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My SPA</title>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <title>My SPA</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script type="module" src="js/main.js" defer></script>
 </head>
 <body>
+    <!-- ===== 헤더 & 네비게이션 ===== -->
     <header class="header">
         <nav class="nav">
-            <div id="logo" ><a href="#">logo</a></div>
+            <div id="logo"><a href="#"><i class="fa-solid fa-code" aria-hidden="true"></i> Portfolio</a></div>
             
             <ul class="nav-menu">
 
@@ -30,15 +35,23 @@
                     <a href="#contact">contact</a>
                 </li>
             </ul>
-            <button type="button" class="dark" id="theme-toggle">dark</button>
+            <button type="button" class="dark" id="theme-toggle" aria-label="다크 모드로 전환">
+                <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+                <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+            </button>
             <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
                 <span class="line"></span>
                 <span class="line"></span>
                 <span class="line"></span>
             </button>
         </nav>
+        <!-- 모바일 딤 오버레이 -->
+        <div id="dim-overlay" class="dim-overlay"></div>
     </header>
+
+    <!-- ===== 메인 콘텐츠 ===== -->
     <main class = "main">
+        <!-- ===== 히어로 섹션 ===== -->
         <section id="hero" class="reveal">
             <div class="typing-container">
                 <h1 class="typing-text">Welcome to My SPA</h1>
@@ -47,13 +60,15 @@
             <p>아래로 스크롤하여 더 많은 정보를 확인하세요.</p>
             <div class="scroll-indicator">↓</div>
         </section>
+
+        <!-- ===== 소개(About) 섹션 ===== -->
         <section id="about" class="reveal">
             <div class="about-wrapper">
                 <div class="img-container">
-                    <img src="images/4DU1dJbNUptdJFGs6l_enP8eNEi2vT_iARjucx4w6QLKQHQ_kQrov3dyfN7Y4sld_3ilQ76pOUim7sr7WBbVkQ.webp" alt="대체 이미지" class="responsive-image">
+                    <img src="images/inno_aca.webp" alt="이노베이션 아카데미" class="responsive-image">
                     <div class="about-content">
                         <h2>자기소개</h2>
-                        <h1>고준석</h1>
+                        <h3>고준석</h3>
                         <p>웹의 모든 계층을 이해하는 풀스택 개발자를 목표로 공부하고 있습니다. </p>
                         <p>HTML/CSS/JavaScript의 기본 원리를 탄탄히 익히고, 사용자 경험을 중심으로 생각하는 개발자가 되고 싶습니다.</p>
                         <ul class="about__info" role="list">
@@ -67,35 +82,40 @@
                             </li>
                             <li>
                                 <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                                <a href="mailto:kjs83036@example.com">kjs83036@example.com</a>
+                                <a href="mailto:kjs83036@example.com">kjs83036@gmail.com</a>
                             </li>
                         </ul>
                     </div>
                 </div>    
             </div>    
         </section>
+
+        <!-- ===== 기술 스택(Skills) 섹션 ===== -->
         <section id="skills" class="reveal">
             <h2>기술 스택</h2>
             <div class="skills-grid">
                 <div class="skills-card">
-                    <img src="images/Python-logo-notext.svg.webp" alt="파이썬 로고">
+                    <img src="images/python.webp" alt="파이썬 로고">
                     <h3>Python</h3>
                 </div>
                 <div class="skills-card">
-                    <img src="images/HTML5_logo_and_wordmark.svg.webp" alt="HTML 로고">
+                    <img src="images/html.webp" alt="HTML 로고">
                     <h3>HTML</h3>
                 </div>
                 <div class="skills-card">
-                    <img src="images/CSS3_logo_and_wordmark.svg.webp" alt="CSS 로고">
+                    <img src="images/css.webp" alt="CSS 로고">
                     <h3>CSS</h3>
                 </div>
                 <div class="skills-card">
-                    <img src="images/JavaScript-logo.png" alt="JS 로고">
+                    <img src="images/javascript.png" alt="JS 로고">
                     <h3>JavaScript</h3>
                 </div>
              </div>
         </section>
-        <section id="projects" class="reveal" aria-labelledby="project-title-1">
+
+        <!-- ===== 프로젝트(Projects) 섹션 ===== -->
+        <section id="projects" class="reveal" aria-labelledby="projects-section-title">
+            <h2 id="projects-section-title">프로젝트</h2>
             <div id="filter-buttons" class="filter-container">
                 <button type="button" class="btn-filter active" data-language="all">전체</button>
                 <button type="button" class="btn-filter" data-language="JavaScript">JavaScript</button>
@@ -108,18 +128,10 @@
                     <p>GitHub에서 최신 프로젝트 목록을 가져옵니다.</p>
                     <button type="button" id="init-load-btn" class="btn-more">프로젝트 로드하기</button>
                 </div>
-                <article class="project-card" aria-labelledby="project-title-1">
-                    <h3 id="project-title-1">Project A</h3>
-                    <p>API에서 불러온 첫 번째 프로젝트 설명입니다.</p>
-                    <a href="#" class="btn-more">자세히 보기</a>
-                </article>
-                <article class="project-card" aria-labelledby="project-title-2">
-                    <h3 id="project-title-2">Project B</h3>
-                    <p>API에서 불러온 두 번째 프로젝트 설명입니다.</p>
-                    <a href="#" class="btn-more">자세히 보기</a>
-                </article>
             </div>
         </section>
+
+        <!-- ===== 연락처(Contact) 섹션 ===== -->
         <section id="contact" class="reveal">
             
             <div class="contact-container">
@@ -131,20 +143,29 @@
 
                 <form id="contactForm" novalidate action="https://formspree.io/f/mbdndpee" method="POST" >
                     <div class="form-group">
-                    <label for="name">이름</label>
-                    <input type="text" id="name" name="name">
+                    <div class="label-row">
+                        <label for="name">이름</label>
+                        <span class="char-counter" id="nameCounter">0 / 50</span>
+                    </div>
+                    <input type="text" id="name" name="name" maxlength="50">
                     <span id="nameError" class="error-message"></span>
                     </div>
 
                     <div class="form-group">
-                    <label for="email">이메일</label>
-                    <input type="email" id="email" name="email">
+                    <div class="label-row">
+                        <label for="email">이메일</label>
+                        <span class="char-counter" id="emailCounter">0 / 100</span>
+                    </div>
+                    <input type="email" id="email" name="email" maxlength="100">
                     <span id="emailError" class="error-message"></span>
                     </div>
 
                     <div class="form-group">
-                    <label for="message">메시지</label>
-                    <textarea id="message" name="message" rows="5"></textarea>
+                    <div class="label-row">
+                        <label for="message">메시지</label>
+                        <span class="char-counter" id="messageCounter">0 / 1000</span>
+                    </div>
+                    <textarea id="message" name="message" rows="5" maxlength="1000"></textarea>
                     <span id="messageError" class="error-message"></span>
                     </div>
 
@@ -152,12 +173,15 @@
                 </form>
             </div>
         </section>
-        <button id="scrollTopBtn" class="scroll-top-btn" aria-label="맨 위로 이동">▲</button>
+        <!-- 맨 위로 스크롤 이동 버튼 -->
+        <button id="scrollTopBtn" class="scroll-top-btn" aria-label="맨 위로 이동"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
     </main>
+
+    <!-- ===== 푸터 ===== -->
     <footer class="footer">
         <div class="footer-container">
             <p>© 2026 Developer. All rights reserved.</p>
-            <a href="http://github.com/kjs83036">깃허브</a>
+            <a href="https://github.com/kjs83036" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
         </div>
         
     </footer>

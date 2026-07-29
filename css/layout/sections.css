@@ -1,0 +1,46 @@
+/* ==========================================
+   공통 섹션 레이아웃 (Sections & Reveal)
+   ========================================== */
+
+.main {
+  padding-top: 80px;
+  min-width: 100%;
+  min-height: 100vh;
+}
+
+section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: var(--text-color);
+}
+
+/* 스크롤 애니메이션 (Reveal) */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 320px) {
+  section {
+    padding: 60px 10px;
+  }
+}

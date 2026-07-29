@@ -1,0 +1,32 @@
+/* ==========================================
+   푸터 레이아웃 (Footer)
+   ========================================== */
+
+.footer {
+  background-color: var(--background-color);
+  border-top: 1px solid var(--card-border);
+  padding: 24px 0;
+  color: var(--text-secondary);
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover {
+  color: #3b82f6;
+}
